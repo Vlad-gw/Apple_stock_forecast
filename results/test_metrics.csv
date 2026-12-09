@@ -1,0 +1,7 @@
+name,family,val_MAPE,MAPE,MAE,MSE,RMSE,selected_by_validation
+combined_encoder_decoder,Encoder–Decoder,1.75604,2.41514,2.32239,12.16967,3.48850,True
+window_5_seq2seq,Seq2Seq,1.75725,2.43220,2.33340,12.23419,3.49774,False
+window_15,LSTM,1.75960,2.41995,2.32567,12.19449,3.49206,False
+GRU_base,GRU,1.76227,2.41561,2.32490,12.23780,3.49826,False
+RNN_base,RNN,1.76328,2.42787,2.33498,12.27232,3.50319,False
+Naive_last_close,Наивный прогноз,1.77937,2.43858,2.34341,12.31027,3.50860,False

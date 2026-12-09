@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="270" viewBox="0 0 1040 270" role="img" aria-labelledby="title desc">
+<title id="title">Time series forecasting pipeline</title><desc id="desc">Historical OHLCV data, chronological split, sliding windows, recurrent models and holdout evaluation.</desc>
+<rect width="1040" height="270" rx="18" fill="#f1f5f9"/>
+<text x="28" y="42" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#0f172a">From historical data to validated forecasts</text>
+<text x="28" y="67" font-family="Arial,sans-serif" font-size="14" fill="#475569">Five trading days ahead • no future targets in the input window</text>
+<g font-family="Arial,sans-serif">
+<g fill="#fff" stroke="#cbd5e1"><rect x="28" y="91" width="178" height="111" rx="12"/><rect x="230" y="91" width="178" height="111" rx="12"/><rect x="432" y="91" width="178" height="111" rx="12"/><rect x="634" y="91" width="178" height="111" rx="12"/><rect x="836" y="91" width="176" height="111" rx="12"/></g>
+<g fill="#0f766e" font-size="13" font-weight="700"><text x="42" y="114">01 / DATA</text><text x="244" y="114">02 / SPLIT</text><text x="446" y="114">03 / WINDOWS</text><text x="648" y="114">04 / MODELS</text><text x="850" y="114">05 / EVALUATE</text></g>
+<g fill="#0f172a" font-size="17" font-weight="700"><text x="42" y="140">OHLCV</text><text x="244" y="140">Chronological</text><text x="446" y="140">Past 5–60 days</text><text x="648" y="140">RNN / LSTM / GRU</text><text x="850" y="140">Holdout test</text></g>
+<g fill="#475569" font-size="13"><text x="42" y="162">10,468 observations</text><text x="42" y="180">1980–2022</text><text x="244" y="162">80 / 10 / 10</text><text x="244" y="180">Train-only scaler</text><text x="446" y="162">Relative prices</text><text x="446" y="180">5 future targets</text><text x="648" y="162">Encoder–Decoder</text><text x="648" y="180">27 experiments</text><text x="850" y="162">MAPE / MAE / RMSE</text><text x="850" y="180">Naive + bootstrap</text></g>
+<g stroke="#64748b" stroke-width="2" fill="none"><path d="M209 146h16m-6-5 6 5-6 5"/><path d="M411 146h16m-6-5 6 5-6 5"/><path d="M613 146h16m-6-5 6 5-6 5"/><path d="M815 146h16m-6-5 6 5-6 5"/></g>
+<rect x="28" y="217" width="984" height="33" rx="8" fill="#0f172a"/><text x="520" y="239" font-size="14" fill="#fff" text-anchor="middle">Validation-based selection → 1,043 test origins × 5 horizons → paired baseline comparison</text></g></svg>

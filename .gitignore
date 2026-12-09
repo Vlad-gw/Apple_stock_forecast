@@ -1,0 +1,17 @@
+# Python / Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+# Downloaded data and generated experiment artifacts
+data/*
+!data/README.md
+lr5_variant12/
+LR5_variant12_results.zip
+*.pt
+*.pth
+*.joblib
